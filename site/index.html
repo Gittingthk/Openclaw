@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="OpenClaw는 내 기기에서 실행되는 개인 AI 어시스턴트입니다. 여러 채널, 로컬 게이트웨이, 모바일 노드, Control UI를 하나로 연결합니다."
+    />
+    <title>OpenClaw | 내 기기에서 실행되는 개인 AI 어시스턴트</title>
+    <link rel="icon" href="../docs/assets/pixel-lobster.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="OpenClaw 홈">
+        <img src="../docs/assets/pixel-lobster.svg" alt="" width="34" height="34" />
+        <span>OpenClaw</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        메뉴
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#features">기능</a>
+        <a href="#flow">작동 방식</a>
+        <a href="#start">시작하기</a>
+        <a href="https://github.com/openclaw/openclaw">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="../docs/assets/showcase/pr-review-telegram.jpg" alt="" />
+          <img src="../docs/assets/showcase/agents-ui.jpg" alt="" />
+          <img src="../docs/assets/showcase/ios-testflight.jpg" alt="" />
+        </div>
+        <div class="hero-content">
+          <img class="wordmark" src="../docs/assets/openclaw-logo-text-dark.svg" alt="OpenClaw" />
+          <p class="eyebrow">Self-hosted personal AI assistant</p>
+          <h1 id="hero-title">내 기기에서 실행되는 개인 AI 어시스턴트.</h1>
+          <p class="hero-copy">
+            WhatsApp, Telegram, Slack, Discord, WebChat, 모바일 노드와 Control UI까지. OpenClaw는 하나의
+            Gateway로 당신의 채널과 AI 에이전트를 연결합니다.
+          </p>
+          <div class="hero-actions" aria-label="주요 링크">
+            <a class="button primary" href="https://docs.openclaw.ai/start/getting-started">시작 가이드</a>
+            <a class="button secondary" href="https://github.com/openclaw/openclaw">GitHub 보기</a>
+          </div>
+          <div class="command-strip" aria-label="권장 시작 명령어">
+            <code>openclaw onboard --install-daemon</code>
+            <button type="button" data-copy="openclaw onboard --install-daemon">복사</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="OpenClaw 요약">
+        <p>
+          OpenClaw는 호스팅 서비스가 아니라 직접 운영하는 개인 게이트웨이입니다. 메시지는 익숙한 채널에서
+          시작되고, 작업은 당신의 규칙과 권한 안에서 실행됩니다.
+        </p>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-title">
+        <div class="section-heading">
+          <p class="eyebrow">Core values</p>
+          <h2 id="features-title">개인 어시스턴트에 필요한 네 가지 기준.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-kicker">01</span>
+            <h3>Self-hosted</h3>
+            <p>Gateway는 내 컴퓨터나 서버에서 실행됩니다. 데이터 흐름과 권한은 운영자가 결정합니다.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-kicker">02</span>
+            <h3>Multi-channel</h3>
+            <p>WhatsApp, Telegram, Slack, Discord, Signal, iMessage, Matrix, WebChat 같은 채널을 함께 연결합니다.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-kicker">03</span>
+            <h3>Agent-native</h3>
+            <p>세션, 도구 사용, 모델 선택, 작업 라우팅을 에이전트 워크플로에 맞춰 다룹니다.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-kicker">04</span>
+            <h3>Privacy & control</h3>
+            <p>채널 허용 목록, 권한, 원격 접근 방식을 명시적으로 관리하며 강력한 기본값을 유지합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section scenes" aria-labelledby="scenes-title">
+        <div class="section-heading">
+          <p class="eyebrow">Use it anywhere</p>
+          <h2 id="scenes-title">주머니에서, 터미널에서, 브라우저에서.</h2>
+        </div>
+        <div class="scene-grid">
+          <figure>
+            <img src="../docs/assets/showcase/pr-review-telegram.jpg" alt="Telegram에서 PR 리뷰를 주고받는 OpenClaw 사용 장면" />
+            <figcaption>Telegram에서 바로 에이전트에게 작업을 맡깁니다.</figcaption>
+          </figure>
+          <figure>
+            <img src="../docs/assets/showcase/agents-ui.jpg" alt="OpenClaw Control UI의 에이전트 화면" />
+            <figcaption>Control UI에서 세션, 도구, 실행 흐름을 확인합니다.</figcaption>
+          </figure>
+          <figure>
+            <img src="../docs/assets/showcase/papla-tts.jpg" alt="음성 기능을 활용하는 OpenClaw 사용 장면" />
+            <figcaption>음성과 모바일 노드로 주변 기기까지 확장합니다.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section flow" id="flow" aria-labelledby="flow-title">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2 id="flow-title">하나의 Gateway가 모든 대화를 연결합니다.</h2>
+        </div>
+        <ol class="flow-steps" aria-label="OpenClaw 작동 흐름">
+          <li>
+            <span>Channels</span>
+            <p>메시지는 WhatsApp, Telegram, Slack, Discord, WebChat 같은 표면에서 들어옵니다.</p>
+          </li>
+          <li>
+            <span>Gateway</span>
+            <p>Gateway가 세션, 권한, 채널 설정, 전달 방식을 관리합니다.</p>
+          </li>
+          <li>
+            <span>Agent</span>
+            <p>선택한 모델과 에이전트가 도구를 사용해 실제 작업을 수행합니다.</p>
+          </li>
+          <li>
+            <span>Devices</span>
+            <p>macOS, iOS, Android 노드와 Control UI가 결과와 상호작용을 이어갑니다.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section start" id="start" aria-labelledby="start-title">
+        <div class="start-copy">
+          <p class="eyebrow">Start in minutes</p>
+          <h2 id="start-title">Node 24를 준비하고 온보딩을 실행하세요.</h2>
+          <p>
+            OpenClaw Onboard가 Gateway, 작업 공간, 채널, 스킬 설정을 단계별로 안내합니다. macOS, Linux,
+            Windows WSL2 환경에서 사용할 수 있습니다.
+          </p>
+          <div class="start-links">
+            <a href="https://docs.openclaw.ai/start/getting-started">Getting Started</a>
+            <a href="https://docs.openclaw.ai">Docs</a>
+          </div>
+        </div>
+        <div class="terminal" aria-label="설치 명령어">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <pre><code>npm install -g openclaw@latest
+openclaw onboard --install-daemon
+openclaw dashboard</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>OpenClaw</strong>
+        <p>MIT licensed, community-driven, built for personal AI that actually does things.</p>
+      </div>
+      <nav aria-label="바닥글 링크">
+        <a href="https://docs.openclaw.ai">Docs</a>
+        <a href="https://github.com/openclaw/openclaw">GitHub</a>
+        <a href="https://github.com/openclaw/openclaw/releases">Releases</a>
+        <a href="https://discord.gg/clawd">Discord</a>
+        <a href="../LICENSE">MIT License</a>
+      </nav>
+    </footer>
+  </body>
+</html>
